@@ -1,0 +1,8 @@
+{
+    "lineup001": {
+        "goalkeeper": [87],
+        "defenders": [87, 82, 90, 83],
+        "midfielders": [77, 81, 88],
+        "attackers": [86, 83, 76]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "px000000": {
+        "name": "Lionel Messi",
+        "short": "Messi",
+        "birthdate": "1987-06-24",
+        "country": "Argentina",
+        "position": "ST",
+        "team": "",
+        "stats": {
+            "goals": 0,
+            "assists": 0
+        },
+        "overall": 90
+    }
+}
